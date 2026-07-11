@@ -10,7 +10,7 @@ __global__ void display(){
 
 int main(){
 
- display<<<1,10>>>();
+ display<<<1,1000000>>>();
  printf("\nBack to CPU ");
 
 // display<<<1,1>>>();
